@@ -1,0 +1,33 @@
+# ── Python ─────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Blender autosaves / runtime ────────────────
+*.blend1
+*.blend2
+*.blend@
+
+# ── OS junk ────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Editors ────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Local SVG output / test scenes ─────────────
+out/
+output/
+*.svg.bak
+test*.blend
+scratch/
